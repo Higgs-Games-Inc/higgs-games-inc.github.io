@@ -1,6 +1,6 @@
 # Higgs Games Inc
 
-The page: https://higgs-games-inc.github.io/Nobody-Left-Breathing/
+The page: https://higgs-games-inc.github.io/
 
 Free games you can download and keep.
 
